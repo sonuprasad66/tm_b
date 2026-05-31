@@ -1,0 +1,1 @@
+{"version":3,"file":"task.transitions.d.ts","sourceRoot":"","sources":["../../src/utils/task.transitions.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,UAAU,CAAC;AAItC,eAAO,MAAM,iBAAiB,GAAI,MAAM,UAAU,EAAE,IAAI,UAAU,KAAG,OAGpE,CAAC;AAEF,eAAO,MAAM,kBAAkB,GAAI,MAAM,UAAU,EAAE,IAAI,UAAU,KAAG,IAIrE,CAAC;AAEF,eAAO,MAAM,qBAAqB,GAAI,MAAM,UAAU,KAAG,UAAU,EAElE,CAAC"}
